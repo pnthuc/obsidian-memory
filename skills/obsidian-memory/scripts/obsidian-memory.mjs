@@ -586,7 +586,7 @@ function runCli(argv) {
         '  audit  [--memory-root <path>] [--config <path>] [--json]',
       ].join('\n'),
     );
-    return command === 'help' || flags.help ? 0 : 1;
+    return command === 'help' || command === '--help' || command === '-h' || flags.help ? 0 : 1;
   } catch (error) {
     if (asJson) {
       console.error(JSON.stringify({ ok: false, error: error.message }, null, 2));
