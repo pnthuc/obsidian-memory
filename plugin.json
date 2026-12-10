@@ -1,0 +1,18 @@
+{
+  "name": "obsidian-memory",
+  "displayName": "Obsidian Memory",
+  "version": "1.0.0",
+  "description": "Persistent, human-editable Obsidian Vault long-term memory for AI coding agents with auto-vault discovery, strict Memory/ folder isolation, and PII/secret guard.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Phan Ngoc Thuc",
+    "url": "https://github.com/pnthuc"
+  },
+  "homepage": "https://github.com/pnthuc/obsidian-memory",
+  "repository": "https://github.com/pnthuc/obsidian-memory",
+  "suggestedPrompts": [
+    "Initialize Obsidian Memory in my active vault",
+    "Recall my Obsidian Memory context for this project",
+    "Audit my Obsidian Memory for broken links and PII leaks"
+  ]
+}
